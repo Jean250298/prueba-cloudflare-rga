@@ -2,21 +2,114 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Prueba Cloudflare</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de Prueba - Cloudflare & GitHub</title>
   <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
       background-color: #f4f6f9;
+      color: #333;
+      line-height: 1.6;
     }
-    h1 { color: #f38020; font-size: 3rem; }
+    header {
+      background-color: #1f2937;
+      color: #fff;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; color: #f38020; }
+    header p { font-size: 0.95rem; color: #d1d5db; margin-top: 0.3rem; }
+    main {
+      max-width: 780px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    article {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      margin-bottom: 1.5rem;
+    }
+    article img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+    .contenido { padding: 1.5rem; }
+    .fecha {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-bottom: 0.5rem;
+    }
+    .contenido h2 {
+      color: #111827;
+      margin-bottom: 0.75rem;
+    }
+    .pilares {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+    .tarjeta {
+      background: #fff;
+      padding: 1.2rem;
+      border-radius: 8px;
+      border-top: 4px solid #f38020;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    .tarjeta h3 { font-size: 1rem; margin-bottom: 0.4rem; color: #1f2937; }
+    .tarjeta p { font-size: 0.88rem; color: #4b5563; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
   </style>
 </head>
 <body>
-  <h1>Hola Mundo</h1>
+  <header>
+    <h1>Blog de Prueba - RGA</h1>
+    <p>Publicado automáticamente desde GitHub hacia Cloudflare</p>
+  </header>
+
+  <main>
+    <article>
+      <!-- Si subes una foto llamada foto.jpg a tu GitHub, cambia el src por src="foto.jpg" -->
+      <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="Foto de ejemplo del blog">
+      <div class="contenido">
+        <div class="fecha">Publicado el 31 de diciembre de 2026</div>
+        <h2>Primera entrada: Prueba de texto e imagen</h2>
+        <p>
+          Esta es una página tipo blog desplegada en Cloudflare a partir de un repositorio
+          en GitHub. Cada vez que se actualiza el código o se agrega una nueva entrada en
+          el repositorio, Cloudflare detecta el cambio y actualiza el sitio público de forma
+          automática.
+        </p>
+      </div>
+    </article>
+
+    <section class="pilares">
+      <div class="tarjeta">
+        <h3>1. Información (D1)</h3>
+        <p>Base de datos SQL en Cloudflare para guardar entradas de texto, registros y formularios.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>2. Archivos (R2)</h3>
+        <p>Almacenamiento en la nube para guardar fotos, PDFs y documentos sin costo por descarga.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>3. Usuarios (Access / Auth)</h3>
+        <p>Control de acceso interno con Cloudflare Access o cuentas con Supabase / Auth0.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Demo técnica desplegada con GitHub + Cloudflare
+  </footer>
 </body>
 </html>
